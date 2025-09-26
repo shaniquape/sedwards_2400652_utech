@@ -1,0 +1,14 @@
+Name: Shaniqua Edwards
+ID: 2400652
+Course: CIT2011 Web Programming
+Assignment: Graded Lab #1 - Personal Profile Webpage
+
+Files included:
+1. index.html - main webpage file
+2. style.css - styling for the webpage
+3. profile.jpg - image used in profile section
+
+Purpose:
+- index.html: Holds the content and structure of the webpage.
+- style.css: Provides the visual layout and design.
+- profile.jpg: Displays the profile picture on the webpage.
